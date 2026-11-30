@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 382.22327041625977
+    "width": 382.22327041625977,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -199,9 +200,9 @@
   },
   "active": "bc41e395c918f551",
   "lastOpenFiles": [
-    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-review-notes.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded.md",
+    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
     "0-INBOX/temp/TX-rgyan/placements.json",
     "0-INBOX/temp/TX-rgyan/build.py",
