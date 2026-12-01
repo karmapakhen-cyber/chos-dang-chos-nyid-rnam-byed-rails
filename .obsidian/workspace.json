@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded.md",
+                "file": "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "རྣམ་བཤད་རྒྱན།-transcluded"
+              "title": "ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།"
             }
           }
         ]
@@ -100,8 +100,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 382.22327041625977,
-    "collapsed": true
+    "width": 382.22327041625977
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -219,24 +218,31 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "bc41e395c918f551",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/toc-enumerations-dbyig-vritti.md",
+    "0-INBOX/temp/toc-candidates-dbyig-vritti.md",
+    "0-INBOX/temp/TOC-dbyig-vritti/candidates/chunk_001.md",
+    "0-INBOX/temp/TOC-dbyig-vritti/w-a001/build.py",
+    "0-INBOX/temp/TOC-dbyig-vritti/w-a001",
+    "0-INBOX/temp/TOC-dbyig-vritti/candidates/chunk_000.md",
+    "0-INBOX/temp/TOC-dbyig-vritti/w-a000",
+    "0-INBOX/temp/TOC-dbyig-vritti/enumerations/chunk_001.md",
+    "0-INBOX/temp/TOC-dbyig-vritti/w-b001/x.py",
+    "0-INBOX/temp/TOC-dbyig-vritti/enumerations/chunk_000.md",
+    "0-INBOX/temp/TOC-dbyig-vritti/w-b000/x.py",
+    "0-INBOX/temp/TOC-dbyig-vritti/w-b000",
+    "0-INBOX/temp/TOC-dbyig-vritti/w-b001/p06.txt",
+    "0-INBOX/temp/TOC-dbyig-vritti/w-b001/p05.txt",
+    "0-INBOX/temp/TOC-dbyig-vritti/w-b001/p04.txt",
+    "0-INBOX/temp/TOC-dbyig-vritti/w-b001/p03.txt",
+    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན། དོན་མཚམས།-review-notes.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded-དོན་མཚམས།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྩ་བ། རྣམ་བཤད་རྒྱན་གྱི་དོན་མཚམས།.md",
-    "0-INBOX/temp/TX-rgyan/units_check.txt",
-    "0-INBOX/temp/TX-rgyan/units.json",
-    "0-INBOX/temp/TX-rgyan/units.py",
-    "0-INBOX/temp/TX-rgyan/rootlines.py",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-review-notes.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded.md",
     "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
-    "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
-    "0-INBOX/temp/TX-rgyan/placements.json",
-    "0-INBOX/temp/TX-rgyan/build.py",
-    "0-INBOX/temp/TX-rgyan/show.py",
-    "0-INBOX/temp/TX-rgyan/diff.py",
-    "0-INBOX/temp/TX-rgyan",
     "0-INBOX/temp/toc-tree-rnam-bshad-rgyan.md",
     "0-INBOX/temp/toc-tree-yeshe-nangwa.md",
     "0-INBOX/temp/toc-tree-qc-rnam-bshad-rgyan.md",
@@ -244,18 +250,11 @@
     "0-INBOX/temp/toc-tree-qc-yeshe-nangwa.md",
     "0-INBOX/temp/toc-tree-qc-source-yeshe-nangwa.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/རྣམ་བཤད་རྒྱན། TOC Tree.md",
-    "0-INBOX/temp/TOC-rnam-bshad-rgyan/finalize.py",
     "0-INBOX/temp/toc-tree-qc-source-rnam-bshad-rgyan.md",
     "0-INBOX/temp/toc-enumerations-rnam-bshad-rgyan.md",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_004.md",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_001.md",
     "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_005.md",
-    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_003.md",
-    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_000.md",
-    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_002.md",
-    "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_004.md",
-    "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_001.md",
-    "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_000.md",
-    "0-INBOX/temp/TOC-rnam-bshad-rgyan/enumerations/chunk_005.md"
+    "0-INBOX/temp/TOC-rnam-bshad-rgyan/candidates/chunk_003.md"
   ]
 }
