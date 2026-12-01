@@ -100,8 +100,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 382.22327041625977,
-    "collapsed": true
+    "width": 382.22327041625977
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -219,8 +218,10 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "b50428170b8d781a",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/TX-dbyig/build.py",
+    "0-INBOX/temp/TX-dbyig",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། TOC Tree.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
     "0-INBOX/temp/toc-tree-qc-source-dbyig-vritti.md",
@@ -241,7 +242,6 @@
     "0-INBOX/temp/TOC-dbyig-vritti/w-b000/x.py",
     "0-INBOX/temp/TOC-dbyig-vritti/w-b000",
     "0-INBOX/temp/TOC-dbyig-vritti/w-b001/p06.txt",
-    "0-INBOX/temp/TOC-dbyig-vritti/w-b001/p05.txt",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན། དོན་མཚམས།-review-notes.md",
@@ -255,7 +255,6 @@
     "0-INBOX/temp/toc-candidates-rnam-bshad-rgyan.md",
     "0-INBOX/temp/toc-tree-qc-yeshe-nangwa.md",
     "0-INBOX/temp/toc-tree-qc-source-yeshe-nangwa.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/རྣམ་བཤད་རྒྱན། TOC Tree.md",
-    "0-INBOX/temp/toc-tree-qc-source-rnam-bshad-rgyan.md"
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/རྣམ་བཤད་རྒྱན། TOC Tree.md"
   ]
 }
