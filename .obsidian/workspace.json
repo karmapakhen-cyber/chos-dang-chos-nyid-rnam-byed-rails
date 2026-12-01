@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded-ཞིབ་པ།.md",
+                "file": "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "འགྲེལ་པ།-transcluded-ཞིབ་པ།"
+              "title": "ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།"
             }
           }
         ]
@@ -214,10 +214,10 @@
   },
   "active": "bc41e395c918f551",
   "lastOpenFiles": [
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded-ཞིབ་པ།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། TOC Tree.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། ཞིབ་པ།-review-notes.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded-ཞིབ་པ།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/རྩ་བ། འགྲེལ་པའི་དོན་མཚམས་ཞིབ་པ།.md",
     "0-INBOX/temp/TX-dbyig/units2.json",
     "0-INBOX/temp/TX-dbyig/build2.py",
