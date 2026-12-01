@@ -1,0 +1,992 @@
+[
+ {
+  "first": "1.1",
+  "last": "1.4",
+  "line": 13,
+  "phrase": null,
+  "toc": "1",
+  "gloss": "རིམ་པ་ཇི་ལྟ་བ་བཞིན་དུ་ཀུན་ནས་ཉོན་མོངས་པའི་མཚན་ཉིད",
+  "note": "Kept as four lines: line 13 quotes all four in full before any explanation. Lines 18-21 then re-quote 1.1-1.2 and gloss 1.1-1.2, then 1.3."
+ },
+ {
+  "first": "2.1",
+  "last": "2.4",
+  "line": 23,
+  "phrase": null,
+  "toc": "1",
+  "gloss": "འདི་ཐམས་ཅད་ནི་གཉིས་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "3.1",
+  "last": "3.2",
+  "line": 25,
+  "phrase": "དེ་ལྟར་ཁྱད་པར་མེད་པར་བརྗོད་ནས།",
+  "toc": "1",
+  "gloss": "ཆོས་ཀྱིས་རབ་ཏུ་ཕྱེ་བ་ནི་འཁོར་བའོ",
+  "note": "The end of 3.2 (chos nyid kyis) opens the next passage."
+ },
+ {
+  "first": "3.3",
+  "last": "3.4",
+  "line": 27,
+  "phrase": null,
+  "toc": "1",
+  "gloss": "ཐེག་པ་གསུམ་གྱིས་མྱ་ངན་ལས་འདས་པའོ",
+  "note": ""
+ },
+ {
+  "first": "4.1",
+  "last": "4.4",
+  "line": 29,
+  "phrase": null,
+  "toc": "1.1",
+  "gloss": "གཉིས་དང་ཇི་ལྟར་མངོན་པར་བརྗོད་པར་སྣང་བ་ནི",
+  "note": "Second half of 4.4 (med snang phyir) is taken up in line 31; even split, kept here."
+ },
+ {
+  "first": "5.1",
+  "last": "5.1",
+  "line": 31,
+  "phrase": null,
+  "toc": "1.1",
+  "gloss": "མེད་པ་སྣང་བའི་ཕྱིར་ཡང་དག་པ་མ་ཡིན་པའོ",
+  "note": "The passage also opens with the end of 4.4."
+ },
+ {
+  "first": "5.2",
+  "last": "5.3",
+  "line": 31,
+  "phrase": "ཀུན་ཏུའི་སྒྲ་དང་",
+  "toc": "1.1",
+  "gloss": "རྟོག་པ་ཙམ་ཡིན་པའི་ཕྱིར་ཀུན་ཏུ་རྟོག་པའོ",
+  "note": ""
+ },
+ {
+  "first": "5.4",
+  "last": "6.3",
+  "line": 33,
+  "phrase": null,
+  "toc": "1.2",
+  "gloss": "དེ་ནི་ཆོས་ཉིད་ཀྱི་མཚན་ཉིད་དོ",
+  "note": "5.4 is reflected only in the opening phrase (chos nyid kyi mtshan nyid ni); gzhan yang is not echoed."
+ },
+ {
+  "first": "6.4",
+  "last": "7.1",
+  "line": 35,
+  "phrase": null,
+  "toc": "1.2",
+  "gloss": "ཀུན་ནས་ཉོན་མོངས་པའི་རྒྱུ་ཡིན་ཏེ",
+  "note": "TOC has no separate node for lines 35-39; 1.2 is the preceding node."
+ },
+ {
+  "first": "7.2",
+  "last": "7.2",
+  "line": 35,
+  "phrase": "མེད་པ་སྣང་བ་ཡང་ཇི་ལྟ་བུ་ཞེ་ན།",
+  "toc": "1.2",
+  "gloss": "སྒྱུ་མའི་གླང་པོ་ཆེ་ལ་སོགས་པ་སྣང་བ་བཞིན་ནོ",
+  "note": ""
+ },
+ {
+  "first": "7.3",
+  "last": "7.3",
+  "line": 35,
+  "phrase": "གཞན་ཡང་ཡོད་པ་ཡང་མི་སྣང་བའི་ཕྱིར་རོ།",
+  "toc": "1.2",
+  "gloss": "ཡོད་པ་ཡང་མི་སྣང་བའི་ཕྱིར་རོ",
+  "note": ""
+ },
+ {
+  "first": "7.4",
+  "last": "8.3",
+  "line": 37,
+  "phrase": null,
+  "toc": "1.2",
+  "gloss": "འཁྲུལ་པ་དང་། མ་འཁྲུལ་པ་དང་",
+  "note": "Explanation runs through line 39."
+ },
+ {
+  "first": "8.4",
+  "last": "9.3",
+  "line": 41,
+  "phrase": null,
+  "toc": "1.2",
+  "gloss": "གཉིས་པོ་དག་ནི་གཅིག་ཉིད་མ་ཡིན",
+  "note": "TOC 2.3 has a matching title, but this passage precedes node 2."
+ },
+ {
+  "first": "9.4",
+  "last": "10.1",
+  "line": 43,
+  "phrase": null,
+  "toc": "2",
+  "gloss": "འཆད་པར་འགྱུར་བ་རྣམ་པ་དྲུག་གིས་སོ",
+  "note": ""
+ },
+ {
+  "first": "10.2",
+  "last": "11.2",
+  "line": 43,
+  "phrase": "འདི་ལྟ་སྟེ། མཚན་ཉིད་དང་། གྲུབ་པ་དང་། གཅིག་ཉིད་མ་ཡིན་ཞིང་སོ་སོ་བ་ཉིད་མ་ཡིན་པ་དང་།",
+  "toc": "2",
+  "gloss": "གཟུང་བ་དང་འཛིན་པར་སྣང་བ་མེད་པ་ལ་འཇུག་པས་སོ",
+  "note": "Kept long: one enumeration sentence listing the six items, with no gloss between them."
+ },
+ {
+  "first": "11.3",
+  "last": "12.1",
+  "line": 43,
+  "phrase": "དེ་ལ་མཚན་ཉིད་དང་། གྲུབ་པ་དང་།",
+  "toc": "2.1",
+  "gloss": "མདོ་ཇི་ལྟ་བ་བཞིན",
+  "note": "Line 45 restates the three items (TOC 2.1-2.3) under this unit."
+ },
+ {
+  "first": "12.2",
+  "last": "12.4",
+  "line": 47,
+  "phrase": null,
+  "toc": "2.4",
+  "gloss": "གང་ཞིག་གང་དུ་འཁོད་པ",
+  "note": ""
+ },
+ {
+  "first": "13.1",
+  "last": "13.2",
+  "line": 47,
+  "phrase": "དེ་ལ་འཇིག་རྟེན་གྱི་ཁམས་ནི",
+  "toc": "2.4",
+  "gloss": "ཐུན་མོང་པ་ལྟ་བུའི་རྣམ་པར་རིག་པ",
+  "note": ""
+ },
+ {
+  "first": "13.3",
+  "last": "13.4",
+  "line": 47,
+  "phrase": "དེ་ཡང་ཅིག་ཤོས་ནི",
+  "toc": "2.4",
+  "gloss": "དེ་ཡང་ཐུན་མོང་དང་ཐུན་མོང་མ་ཡིན་པའོ",
+  "note": ""
+ },
+ {
+  "first": "14.1",
+  "last": "15.2",
+  "line": 47,
+  "phrase": "དེ་ཡང་སྐྱེ་བ་དང་། ཐ་སྙད་དང་།",
+  "toc": "2.4",
+  "gloss": "བདག་པོ་ཉིད་ཀྱིས་ཕན་ཚུན་རྒྱུ",
+  "note": "Kept long: all six lines are quoted as one sentence ending thun mong ba'o, then explained as a whole."
+ },
+ {
+  "first": "15.3",
+  "last": "16.3",
+  "line": 49,
+  "phrase": null,
+  "toc": "2.5",
+  "gloss": "གནས་དང་། རྣམ་པར་རིག་པ་དང་། ལས་དང་",
+  "note": "Kept long: eight items quoted in full as one sentence, then explained; only gnas, rnam rig and las get their own gloss, the rest is left as in the root."
+ },
+ {
+  "first": "16.4",
+  "last": "17.4",
+  "line": 53,
+  "phrase": null,
+  "toc": "2.6",
+  "gloss": "ཕྱི་རོལ་གྱི་གཟུང་བ་ཐུན་མོང་པར་སྣང་བ",
+  "note": "Kept long: one quotation closed by zhes bya ba ni, then explained as a whole."
+ },
+ {
+  "first": "18.1",
+  "last": "19.2",
+  "line": 55,
+  "phrase": null,
+  "toc": "2.6",
+  "gloss": "ཕན་ཚུན་ཡུལ་དུ་འགྱུར་བ་མ་ཡིན་པ་སྟེ",
+  "note": "Kept long: one sentence (subject 18.1-18.3, predicate 18.4-19.2); the reason clause that follows is the next unit."
+ },
+ {
+  "first": "19.3",
+  "last": "19.4",
+  "line": 55,
+  "phrase": "དེ་ཅིའི་ཕྱིར་ཞེ་ན། མཉམ་པར་མ་བཞག་པ",
+  "toc": "2.6",
+  "gloss": "རང་གི་རྣམ་པར་རྟོག་པ་སྣང་བའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "20.1",
+  "last": "20.3",
+  "line": 55,
+  "phrase": "ཅིག་ཤོས་མཉམ་པར་བཞག་པ་ལ་ཡང་",
+  "toc": "2.6",
+  "gloss": "དེའི་གཟུགས་བརྙན་སྣང་བའི་ཕྱིར",
+  "note": "Explanation continues into line 57."
+ },
+ {
+  "first": "20.4",
+  "last": "21.1",
+  "line": 57,
+  "phrase": "གཟུང་བར་སྣང་བ་དེ་མེད་པར་གྲུབ་པ་ན",
+  "toc": "2.6",
+  "gloss": "འཛིན་པར་སྣང་བ་མེད་པར་གྲུབ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "21.2",
+  "last": "21.4",
+  "line": 57,
+  "phrase": "དེ་ལས་ཀྱང་གཟུང་བ་དང་",
+  "toc": "2.6",
+  "gloss": "འཇུག་པའི་རིམ་གྱིས་གྲུབ་པར་རིག་པར་བྱའོ",
+  "note": "The end of 21.4 (thog med pa'i) opens the next unit's sentence."
+ },
+ {
+  "first": "22.1",
+  "last": "22.1",
+  "line": 57,
+  "phrase": "དེ་ཅིའི་ཕྱིར་ཞེ་ན། ཐོག་མ་མེད་པའི་",
+  "toc": "2.6",
+  "gloss": "ཀུན་ནས་ལྡང་བ་གྲུབ་པའི་ཕྱིར",
+  "note": "Explanation continues into line 59."
+ },
+ {
+  "first": "22.2",
+  "last": "22.3",
+  "line": 59,
+  "phrase": "འདི་ལས་ཀྱང་གཟུང་བ་དང་",
+  "toc": "2.6",
+  "gloss": "གཉིས་ཡོངས་སུ་མ་གྲུབ་པར་རབ་ཏུ་གྲུབ་པའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "22.4",
+  "last": "23.1",
+  "line": 61,
+  "phrase": null,
+  "toc": "3",
+  "gloss": "འཆད་པར་འགྱུར་བ་དྲུག་གིས་སོ",
+  "note": ""
+ },
+ {
+  "first": "23.2",
+  "last": "24.1",
+  "line": 61,
+  "phrase": "འདི་ལྟ་སྟེ། མཚན་ཉིད་དང་། གནས་དང་།",
+  "toc": "3",
+  "gloss": "དེའི་བདག་ཉིད་དུ་ཉེ་བར་སོན་པ་ལ་འཇུག་པས་སོ",
+  "note": ""
+ },
+ {
+  "first": "24.2",
+  "last": "24.2",
+  "line": 61,
+  "phrase": "དེ་ལ་མཚན་ཉིད་ནི་གཟུང་བ",
+  "toc": "3.1",
+  "gloss": "ཆོས་ཉིད་ཀྱི་མཚན་ཉིད་དོ་ཞེས་བྱ་བ་མདོ་ཇི་ལྟ་བ་བཞིན",
+  "note": "Only restated, with the remark that it is as in the root; not further explained."
+ },
+ {
+  "first": "24.3",
+  "last": "24.4",
+  "line": 61,
+  "phrase": "དེ་ལ་གནས་ནི་ཆོས་ཐམས་ཅད",
+  "toc": "3.2",
+  "gloss": "གསུང་རབ་ཡན་ལག་བཅུ་གཉིས",
+  "note": "Explanation continues into line 63."
+ },
+ {
+  "first": "25.1",
+  "last": "25.4",
+  "line": 63,
+  "phrase": "དེ་ལ་ངེས་པར་རྟོག་པ་ནི།",
+  "toc": "3.3",
+  "gloss": "སྦྱོར་བའི་ལམ་ཐམས་ཅད",
+  "note": ""
+ },
+ {
+  "first": "26.1",
+  "last": "26.4",
+  "line": 63,
+  "phrase": "དེ་ལ་རེག་པ་ནི་ཡང་དག",
+  "toc": "3.4",
+  "gloss": "ཡང་དག་པའི་ལྟ་བ་ཐོབ་པའི་ཕྱིར",
+  "note": "Explanation continues into line 65."
+ },
+ {
+  "first": "27.1",
+  "last": "27.4",
+  "line": 65,
+  "phrase": "རེག་པའི་དོན་དེ་དག་ཏུ",
+  "toc": "3.5",
+  "gloss": "དེའི་དྲི་མ་དྲུངས་དབྱུང་བའི་དོན་དུ",
+  "note": "Quoted in full (the commentary puts the content of 27.4 first), then explained; 27.4 is re-quoted further on in line 65."
+ },
+ {
+  "first": "28.1",
+  "last": "28.4",
+  "line": 67,
+  "phrase": null,
+  "toc": "3.6",
+  "gloss": "དེ་བཞིན་ཉིད་དྲི་མ་མེད་པར་གྱུར་པ་ན",
+  "note": "The quotation also takes the first word (snang ba) of 29.1."
+ },
+ {
+  "first": "29.1",
+  "last": "29.2",
+  "line": 67,
+  "phrase": "དེ་ཡང་གནས་ཡོངས་སུ་གྱུར་པ་ཡོངས་སུ་གྲུབ་པ",
+  "toc": "3.6",
+  "gloss": "ཡོངས་སུ་གྲུབ་པ་ཡིན་ཏེ",
+  "note": "Passage boundaries fall inside lines: snang ba (29.1) goes with 28; rnam pa bcus (end of 29.2) opens line 69."
+ },
+ {
+  "first": "29.3",
+  "last": "29.4",
+  "line": 69,
+  "phrase": null,
+  "toc": "4",
+  "gloss": "འཆད་པར་འགྱུར་བ་རྣམ་པ་བཅུས་སོ",
+  "note": ""
+ },
+ {
+  "first": "30.1",
+  "last": "30.4",
+  "line": 69,
+  "phrase": "འདི་ལྟ་སྟེ། རང་བཞིན་དང་།",
+  "toc": "4",
+  "gloss": "ཕན་ཡོན་ལ་འཇུག་པས་སོ",
+  "note": ""
+ },
+ {
+  "first": "31.1",
+  "last": "32.1",
+  "line": 69,
+  "phrase": "དེ་ལ་དང་པོར་རང་བཞིན་ལ་འཇུག་པ་ནི",
+  "toc": "4.1",
+  "gloss": "གློ་བུར་གྱི་དྲི་མ་དང་",
+  "note": "Kept long: one definition sentence quoted in full, then explained as a whole."
+ },
+ {
+  "first": "32.2",
+  "last": "34.1",
+  "line": 71,
+  "phrase": null,
+  "toc": "4.2",
+  "gloss": "ཐུན་མོང་པ་སྣོད་ཀྱི་རྣམ་པར་རིག་པའི",
+  "note": "Kept long: the three bases are quoted in full as one sentence closed by zhes bya ba la, then explained together."
+ },
+ {
+  "first": "34.2",
+  "last": "35.1",
+  "line": 71,
+  "phrase": "དེ་ལ་གང་ཟག་ལ་འཇུག་པ་ནི",
+  "toc": "4.3",
+  "gloss": "དང་པོ་གཉིས་ནི་སངས་རྒྱས",
+  "note": ""
+ },
+ {
+  "first": "35.2",
+  "last": "35.3",
+  "line": 71,
+  "phrase": "ཕྱི་མ་ནི་ཉན་ཐོས་",
+  "toc": "4.3",
+  "gloss": "རང་སངས་རྒྱས་རྣམས་ཀྱི་ཡང་ཡིན",
+  "note": ""
+ },
+ {
+  "first": "35.4",
+  "last": "36.2",
+  "line": 73,
+  "phrase": null,
+  "toc": "4.4",
+  "gloss": "ཞིང་ཡོངས་སུ་དག་པའི་ཁྱད་པར",
+  "note": ""
+ },
+ {
+  "first": "36.3",
+  "last": "37.2",
+  "line": 73,
+  "phrase": "ཆོས་ཀྱི་སྐུ་དང་། ལོངས་སྤྱོད་རྫོགས་པ་དང་། སྤྲུལ་པའི་སྐུ་ཐོབ་པས",
+  "toc": "4.4",
+  "gloss": "འདོམས་པ་དང་། དབང་འབྱོར་པ་ཉིད་ཐོབ་པའི་ཁྱད་པར",
+  "note": ""
+ },
+ {
+  "first": "37.3",
+  "last": "38.3",
+  "line": 75,
+  "phrase": null,
+  "toc": "4.5",
+  "gloss": "སྔོན་གྱི་སྨོན་ལམ་གྱི་ཁྱད་པར",
+  "note": "Kept long: quoted in full (closed by zhes bya ba la), then explained item by item through line 77."
+ },
+ {
+  "first": "38.4",
+  "last": "38.4",
+  "line": 77,
+  "phrase": "དེ་ལ་གནས་ཡོངས་སུ་གྱུར་པའི་རྟེན་ནི",
+  "toc": "4.6",
+  "gloss": "རྣམ་པར་མི་རྟོག་པའི་ཡེ་ཤེས་ཡིན་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "39.1",
+  "last": "39.2",
+  "line": 79,
+  "phrase": null,
+  "toc": "4.6.1",
+  "gloss": "འཇུག་པ་རྣམ་པ་དྲུག་གིས་སོ",
+  "note": ""
+ },
+ {
+  "first": "39.3",
+  "last": "40.2",
+  "line": 79,
+  "phrase": "འཇུག་པ་རྣམ་པ་དྲུག་ཀྱང་།",
+  "toc": "4.6.1",
+  "gloss": "ཡོངས་སུ་ཤེས་པ་ལས་སོ",
+  "note": "The commentary list has seven items (adds rjes su bsngags pa)."
+ },
+ {
+  "first": "40.3",
+  "last": "40.4",
+  "line": 79,
+  "phrase": "དེ་ལ་དམིགས་པ་ལ་འཇུག་པ་ནི",
+  "toc": "4.6.1.1",
+  "gloss": "དེ་མ་ཐག་ཏུ་འཆད་པར་འགྱུར་བས་སོ",
+  "note": ""
+ },
+ {
+  "first": "41.1",
+  "last": "41.3",
+  "line": 79,
+  "phrase": "འདི་ལྟ་སྟེ། ཐེག་པ་ཆེན་པོ་སྟོན་པ་དང་།",
+  "toc": "4.6.1.1",
+  "gloss": "ཚོགས་ཡོངས་སུ་རྫོགས་པས་སོ",
+  "note": "Explanation continues into line 81."
+ },
+ {
+  "first": "41.4",
+  "last": "42.4",
+  "line": 81,
+  "phrase": "དེ་ལ་མཚན་མ་སྤངས་པ་ལ་འཇུག་པ་ནི",
+  "toc": "4.6.1.2",
+  "gloss": "མི་མཐུན་པའི་ཕྱོགས་དང་། གཉེན་པོ་དང་",
+  "note": "Kept long: heading and four items form one unbroken sentence; the item glosses follow it."
+ },
+ {
+  "first": "43.1",
+  "last": "43.4",
+  "line": 81,
+  "phrase": "དེ་ལྟར་ཡིན་དང་འདིས་ནི",
+  "toc": "4.6.1.2",
+  "gloss": "རགས་པ་དང་། འབྲིང་དང་། ཕྲ་མོ་དང་",
+  "note": "Explanation continues into line 83."
+ },
+ {
+  "first": "44.1",
+  "last": "44.2",
+  "line": 83,
+  "phrase": "དེ་  ལ་ཡང་དག་པའི་སྦྱོར་བ་ལ་འཇུག་པ་ནི",
+  "toc": "4.6.1.3",
+  "gloss": "རྣམ་པ་གཉིས་ཏེ",
+  "note": "The commentary reads two kinds (gnyis) but then gives four. Phrase keeps the double space in the source."
+ },
+ {
+  "first": "44.3",
+  "last": "44.3",
+  "line": 83,
+  "phrase": "དམིགས་པའི་སྦྱོར་བས་ནི་རྣམ་པར",
+  "toc": "4.6.1.3.1",
+  "gloss": "རྣམ་པར་རིག་པ་ཙམ་དམིགས་པའི་སྦྱོར་བ་ལས་སོ",
+  "note": ""
+ },
+ {
+  "first": "44.4",
+  "last": "44.4",
+  "line": 83,
+  "phrase": "མི་དམིགས་པའི་སྦྱོར་བས་ནི་དོན་མི",
+  "toc": "4.6.1.3.2",
+  "gloss": "དོན་མི་དམིགས་པ་ལས་སོ",
+  "note": ""
+ },
+ {
+  "first": "45.1",
+  "last": "45.1",
+  "line": 83,
+  "phrase": "དམིགས་པ་མི་དམིགས་པའི་སྦྱོར་བས་ནི",
+  "toc": "4.6.1.3.3",
+  "gloss": "རྣམ་པར་རིག་པ་ཙམ་མི་དམིགས་པ་ལས་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "45.2",
+  "last": "45.2",
+  "line": 83,
+  "phrase": "དམིགས་པ་མི་དམིགས་པའི་སྦྱོར་བ་ནི་གཉིས་པ",
+  "toc": "4.6.1.3.4",
+  "gloss": "གཉིས་མེད་པ་དམིགས་པ་ལས་སོ",
+  "note": ""
+ },
+ {
+  "first": "45.3",
+  "last": "45.4",
+  "line": 85,
+  "phrase": null,
+  "toc": "4.6.1.4",
+  "gloss": "རྣམ་པ་གསུམ་གྱིས་ཏེ",
+  "note": ""
+ },
+ {
+  "first": "46.1",
+  "last": "46.3",
+  "line": 85,
+  "phrase": "ཆོས་ཉིད་གནས་པ་ལས་ནི",
+  "toc": "4.6.1.4.1",
+  "gloss": "བརྗོད་དུ་མེད་པའི་མཚན་ཉིད་ལ་གནས་པའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "46.4",
+  "last": "47.3",
+  "line": 85,
+  "phrase": "མི་སྣང་བ་ལས་ནི་གཉིས་དང་།",
+  "toc": "4.6.1.4.2",
+  "gloss": "སྣོད་ཀྱི་འཇིག་རྟེན་མི་སྣང་བའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "47.4",
+  "last": "49.1",
+  "line": 85,
+  "phrase": "དེ་ལྟར་གྱུར་ན་ཅི་ཞིག་བསྟན་པར་འགྱུར་ཞེ་ན།",
+  "toc": "4.6.1.4.2",
+  "gloss": "བརྟག་ཏུ་མེད་པ། བསྟན་དུ་མེད་པ",
+  "note": "Kept long: the six epithets are quoted in full, then glossed one by one in line 87."
+ },
+ {
+  "first": "49.2",
+  "last": "49.3",
+  "line": 87,
+  "phrase": "སྣང་བ་ལས་ནི་ཆོས་ཐམས་ཅད",
+  "toc": "4.6.1.4.3",
+  "gloss": "ནམ་མཁའི་དཀྱིལ་འཁོར་དང་མཉམ་",
+  "note": ""
+ },
+ {
+  "first": "49.4",
+  "last": "50.1",
+  "line": 87,
+  "phrase": "འདུ་བྱེད་ཐམས་ཅད་སྒྱུ་མ",
+  "toc": "4.6.1.4.3",
+  "gloss": "སྒྱུ་མ་ལ་སོགས་པ་ལྟ་བུར་སྣང་བའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "50.2",
+  "last": "50.2",
+  "line": 89,
+  "phrase": null,
+  "toc": "4.6.1.6",
+  "gloss": "ཕན་ཡོན་ལ་འཇུག་པ་ནི་རྣམ་པ་བཞི་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "50.3",
+  "last": "50.3",
+  "line": 89,
+  "phrase": "ཆོས་ཀྱི་སྐུ་རྫོགས་པར་ཐོབ་པས་ནི",
+  "toc": "4.6.1.6.1",
+  "gloss": "གནས་ཡོངས་སུ་གྱུར་པས་སོ",
+  "note": ""
+ },
+ {
+  "first": "50.4",
+  "last": "50.4",
+  "line": 89,
+  "phrase": "བདེ་བར་གནས་པ་མཆོག་ཐོབ་པས་ནི",
+  "toc": "4.6.1.6.2",
+  "gloss": "ཟག་པ་དང་བཅས་པའི་བདེ་བ་སྤངས་པ",
+  "note": ""
+ },
+ {
+  "first": "51.1",
+  "last": "51.1",
+  "line": 89,
+  "phrase": "སྟོན་པ་ལ་དབང་འབྱོར་པས་ནི",
+  "toc": "4.6.1.6.3",
+  "gloss": "ཤེས་བྱ་ཇི་ལྟ་བ་དང་",
+  "note": "Matched by order: the commentary says ston pa where the root says gzigs pa."
+ },
+ {
+  "first": "51.2",
+  "last": "51.2",
+  "line": 89,
+  "phrase": "འདོམས་པ་ལ་དབང་འབྱོར་བ་ཉིད་ཐོབ་པས་ནི",
+  "toc": "4.6.1.6.4",
+  "gloss": "ཇི་ལྟར་འོས་པར་བསྟན་པའི་སྒོ",
+  "note": "Matched by order: the commentary says 'doms pa where the root says ston."
+ },
+ {
+  "first": "51.3",
+  "last": "52.4",
+  "line": 91,
+  "phrase": null,
+  "toc": "4.6.1.7",
+  "gloss": "གཉེན་པོ་ཡོངས་སུ་ཤེས་པ་དང་",
+  "note": "Kept long: heading and four items form one enumeration sentence; each item is explained under its own later unit."
+ },
+ {
+  "first": "53.1",
+  "last": "54.3",
+  "line": 91,
+  "phrase": "དེ་ལ་གཉེན་པོ་ཡོངས་སུ་ཤེས་པ་ནི།",
+  "toc": "4.6.1.7.1",
+  "gloss": "མེད་པར་འཛིན་པ་རྣམ་པ་ལྔའི་གཉེན་པོ",
+  "note": "Kept long: quoted in full (closed by zhes bya ba la), then explained, including the five wrong apprehensions."
+ },
+ {
+  "first": "54.4",
+  "last": "55.4",
+  "line": 93,
+  "phrase": null,
+  "toc": "4.6.1.7.2",
+  "gloss": "ཡིད་ལ་མི་བྱེད་པ་དང་",
+  "note": "Kept long: the five are quoted in full as one sentence, then refuted one by one through line 95."
+ },
+ {
+  "first": "56.1",
+  "last": "57.2",
+  "line": 97,
+  "phrase": null,
+  "toc": "4.6.1.7.3",
+  "gloss": "ཉི་ཚེ་བ་མ་ཡིན་པ་ཉིད་དང་",
+  "note": "Kept long: the five distinctions are quoted in full as one sentence, then explained through line 99."
+ },
+ {
+  "first": "57.3",
+  "last": "60.3",
+  "line": 101,
+  "phrase": null,
+  "toc": "4.6.1.7.4",
+  "gloss": "རྣམ་པར་རྟོག་པ་རིང་དུ་བྱེད་པ་དང་",
+  "note": "Kept long: the five activities are quoted in full as one quotation (closed by zhes bya ba la), then explained one by one in the rest of line 101."
+ },
+ {
+  "first": "60.4",
+  "last": "61.4",
+  "line": 103,
+  "phrase": null,
+  "toc": "4.7",
+  "gloss": "འཇུག་པར་འདོད་པའི་བྱང་ཆུབ་སེམས་དཔའ",
+  "note": "Kept long: heading and 61.1-61.4 are paraphrased as one sentence."
+ },
+ {
+  "first": "62.1",
+  "last": "62.3",
+  "line": 103,
+  "phrase": "གོ་རིམས་ཀྱང་སྟོན་ཏེ།",
+  "toc": "4.7",
+  "gloss": "ས་བོན་ཐམས་ཅད་པ་ཞེས་བྱ་བ་ནི",
+  "note": "The passage beneath glosses 62.2-62.3 only; 62.1 (de bzhin nyid mi shes pa) is glossed later in line 103, after 63.1, because the commentary orders the words differently."
+ },
+ {
+  "first": "62.4",
+  "last": "62.4",
+  "line": 103,
+  "phrase": "མེད་པ་གཉིས་སུ་སྣང་བའི་རྒྱུ་ཞེས",
+  "toc": "4.7",
+  "gloss": "བག་ཆགས་ཀྱིས་ཡོངས་སུ་ཟིན་པའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "63.1",
+  "last": "63.1",
+  "line": 103,
+  "phrase": "དེ་ལ་བརྟེན་པའི་རྒྱུད་གཞན",
+  "toc": "4.7",
+  "gloss": "འཇུག་པའི་རྣམ་པར་ཤེས་པར་རྟོགས་པའོ",
+  "note": "The gloss of 62.1 follows inside this passage."
+ },
+ {
+  "first": "63.2",
+  "last": "63.3",
+  "line": 103,
+  "phrase": "དེའི་ཕྱིར་ཞེས་བྱ་བ་ནི",
+  "toc": "4.7",
+  "gloss": "རྒྱུ་དང་བཅས་པའི་འབྲས་བུ",
+  "note": ""
+ },
+ {
+  "first": "63.4",
+  "last": "63.4",
+  "line": 103,
+  "phrase": "གཞན་ཡང་དེ་སྣང་བས་ནི",
+  "toc": "4.7",
+  "gloss": "དེ་བཞིན་ཉིད་མི་སྣང་བའོ",
+  "note": ""
+ },
+ {
+  "first": "64.1",
+  "last": "64.1",
+  "line": 103,
+  "phrase": "དེ་མི་སྣང་བས་ནི་ཆོས་ཉིད",
+  "toc": "4.7",
+  "gloss": "དེ་མེད་པས་རབ་ཏུ་ཕྱེ་བ",
+  "note": "The commentary reads chos nyid mi snang where the root reads chos nyid snang."
+ },
+ {
+  "first": "64.2",
+  "last": "64.4",
+  "line": 105,
+  "phrase": null,
+  "toc": "4.7",
+  "gloss": "རྣམ་པར་མི་རྟོག་པའི་ཡེ་ཤེས་ལ་འཇུག་པ་ཡིན་ནོ",
+  "note": ""
+ },
+ {
+  "first": "65.1",
+  "last": "65.1",
+  "line": 105,
+  "phrase": "དེ་ལྟར་དམིགས་པ་ལས་ནི་ཞེས",
+  "toc": "4.7",
+  "gloss": "རྣམ་པར་རིག་པ་ཙམ་དུ་དམིགས་པ་ལ་འཇུག་གོ",
+  "note": ""
+ },
+ {
+  "first": "65.2",
+  "last": "65.2",
+  "line": 105,
+  "phrase": "རྣམ་པར་རིག་པ་ཙམ་དུ་དམིགས་པ་ལས་ནི་དོན",
+  "toc": "4.7",
+  "gloss": "དོན་ཐམས་ཅད་མི་དམིགས་པ་ལ་འཇུག་གོ",
+  "note": ""
+ },
+ {
+  "first": "65.3",
+  "last": "65.4",
+  "line": 105,
+  "phrase": "དོན་ཐམས་ཅད་མི་དམིགས་པ་ལས་ནི་རྣམ",
+  "toc": "4.7",
+  "gloss": "རྣམ་པར་རིག་པ་ཙམ་དུ་མི་དམིགས་པ་ལ་འཇུག་གོ",
+  "note": ""
+ },
+ {
+  "first": "66.1",
+  "last": "66.1",
+  "line": 107,
+  "phrase": null,
+  "toc": "4.7",
+  "gloss": "གཟུང་བ་དང་འཛིན་པ་མི་དམིགས་པ་ལས་སོ",
+  "note": "The last words of 66.1 (gnyis po) are quoted with 66.2."
+ },
+ {
+  "first": "66.2",
+  "last": "66.2",
+  "line": 107,
+  "phrase": "གཉིས་པོ་ཁྱད་པར་མེད་པ་དམིགས་པ་ལ་འཇུག་གོ",
+  "toc": "4.7",
+  "gloss": "གཉིས་སུ་མེད་པ་ཉིད་ཀྱིས",
+  "note": ""
+ },
+ {
+  "first": "66.3",
+  "last": "66.3",
+  "line": 107,
+  "phrase": "དེ་ལ་གཉིས་མི་དམིགས་པ་གང་ཡིན་པ",
+  "toc": "4.7",
+  "gloss": "གཟུང་བ་དང་འཛིན་པ་མི་དམིགས་པའོ",
+  "note": ""
+ },
+ {
+  "first": "66.4",
+  "last": "66.4",
+  "line": 107,
+  "phrase": "དེ་ནི་རྣམ་པར་མི་རྟོག་པའི་ཡེ་ཤེས་ཞེས",
+  "toc": "4.7",
+  "gloss": "བརྗོད་པར་བྱ་བ་བསྟན་ཏེ",
+  "note": "The word ye shes (start of 67.1) is quoted here."
+ },
+ {
+  "first": "67.1",
+  "last": "67.1",
+  "line": 109,
+  "phrase": null,
+  "toc": "4.7",
+  "gloss": "དམིགས་པ་མེད་པ་ཞེས་བྱ་བ་ནི",
+  "note": ""
+ },
+ {
+  "first": "67.2",
+  "last": "67.3",
+  "line": 109,
+  "phrase": "དེ་ནི་མཚན་མ་ཐམས་ཅད་",
+  "toc": "4.7",
+  "gloss": "རབ་ཏུ་ཕྱེ་བ་ཡིན་པའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "67.4",
+  "last": "68.1",
+  "line": 111,
+  "phrase": null,
+  "toc": "4.8",
+  "gloss": "སྦྱོར་བ་ལ་འཇུག་པ་དེ་ཡང་རྣམ་པ་བཞི་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "68.2",
+  "last": "68.3",
+  "line": 111,
+  "phrase": "མོས་པའི་སྦྱོར་བས་ནི་མོས་པས",
+  "toc": "4.8.1",
+  "gloss": "མོས་པས་སྤྱོད་པའི་ས་ལ་སྟེ",
+  "note": ""
+ },
+ {
+  "first": "68.4",
+  "last": "68.4",
+  "line": 111,
+  "phrase": "དེ་ནི་སྔར་བསྟན་པའི་ངེས་པར",
+  "toc": "4.8.1",
+  "gloss": "ངེས་པར་རྟོགས་པའི་གནས་སྐབས",
+  "note": ""
+ },
+ {
+  "first": "69.1",
+  "last": "69.2",
+  "line": 111,
+  "phrase": "རབ་ཏུ་རྟོགས་པའི་སྦྱོར་བས་ནི",
+  "toc": "4.8.2",
+  "gloss": "མཐོང་བའི་ལམ་གྱིས་ཆོས་ཀྱི་དབྱིངས",
+  "note": ""
+ },
+ {
+  "first": "69.3",
+  "last": "69.3",
+  "line": 111,
+  "phrase": "དེ་ཡང་སྔར་བསྟན་པའི་རེག་པའི",
+  "toc": "4.8.2",
+  "gloss": "རེག་པའི་གནས་སྐབས",
+  "note": ""
+ },
+ {
+  "first": "69.4",
+  "last": "70.1",
+  "line": 111,
+  "phrase": "སྒོམ་པའི་སྦྱོར་བས་ནི་ཡོངས་སུ",
+  "toc": "4.8.3",
+  "gloss": "མཚན་མ་ཀུན་ཏུ་སྤྱོད་པའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "70.2",
+  "last": "70.2",
+  "line": 111,
+  "phrase": "ཡོངས་སུ་དག་པའི་ས་གསུམ་དུ",
+  "toc": "4.8.3",
+  "gloss": "བརྒྱད་པ་ལ་སོགས་པར་རོ",
+  "note": ""
+ },
+ {
+  "first": "70.3",
+  "last": "70.3",
+  "line": 113,
+  "phrase": null,
+  "toc": "4.8.3",
+  "gloss": "རྗེས་སུ་དྲན་པའི་གནས་སྐབས་ཉིད་དེ",
+  "note": ""
+ },
+ {
+  "first": "70.4",
+  "last": "71.2",
+  "line": 113,
+  "phrase": "མཐར་ཐུག་པའི་སྦྱོར་བས་ནི་སངས་རྒྱས་ཀྱི",
+  "toc": "4.8.4",
+  "gloss": "སངས་རྒྱས་ཀྱི་མཛད་པ་རྒྱུན་མི་འཆད་པའི་ཕྱིར",
+  "note": ""
+ },
+ {
+  "first": "71.3",
+  "last": "71.4",
+  "line": 113,
+  "phrase": "དེ་ཡང་སྔར་བསྟན་པའི་དེའི་བདག་ཉིད",
+  "toc": "4.8.4",
+  "gloss": "ཉེ་བར་སོན་པའི་གནས་སྐབས་ཉིད་དོ",
+  "note": ""
+ },
+ {
+  "first": "72.1",
+  "last": "72.3",
+  "line": 115,
+  "phrase": null,
+  "toc": "4.9",
+  "gloss": "ཉེས་དམིགས་བཞི་སྟེ",
+  "note": "The end of 72.3 (nyon mongs pa) opens the next unit's sentence."
+ },
+ {
+  "first": "72.4",
+  "last": "72.4",
+  "line": 115,
+  "phrase": "འདི་ལྟ་སྟེ། ཉོན་མོངས་པ་",
+  "toc": "4.9.1",
+  "gloss": "མི་འཇུག་པའི་རྟེན་མེད་པའི་ཉེས་དམིགས",
+  "note": ""
+ },
+ {
+  "first": "73.1",
+  "last": "73.1",
+  "line": 115,
+  "phrase": "དེ་བཞིན་དུ་ཇི་ལྟར་ཟག་པ",
+  "toc": "4.9.2",
+  "gloss": "ལམ་འཇུག་པའི་རྟེན་མེད་པའི་ཉེས་པར",
+  "note": ""
+ },
+ {
+  "first": "73.2",
+  "last": "73.3",
+  "line": 117,
+  "phrase": null,
+  "toc": "4.9.3",
+  "gloss": "མྱ་ངན་ལས་འདས་པའི་གང་ཟག་ཏུ་གདགས་པའི་གཞི་མེད",
+  "note": ""
+ },
+ {
+  "first": "73.4",
+  "last": "74.1",
+  "line": 117,
+  "phrase": "བྱང་ཆུབ་གསུམ་གྱི་ཁྱད་པར",
+  "toc": "4.9.4",
+  "gloss": "ཉེས་པ་ནི་བཞི་པ་ཡིན་ནོ",
+  "note": "The fourth fault is only named, not explained."
+ },
+ {
+  "first": "74.2",
+  "last": "74.3",
+  "line": 117,
+  "phrase": "དེའི་ཕྱིར་གཞིའི་དངོས་པོ་མེད་པའི",
+  "toc": "4.10",
+  "gloss": "དེ་ལས་བཟློག་པ་ཕན་ཡོན་རྣམ་པ་བཞི",
+  "note": "The four benefits are only stated, not itemised."
+ },
+ {
+  "first": "74.4",
+  "last": "75.1",
+  "line": 119,
+  "phrase": null,
+  "toc": "4.10",
+  "gloss": "མེད་པར་སྣང་བའི་དཔེ་ནི་སྒྱུ་མ",
+  "note": "TOC has no node for the closing examples (lines 119-125); 4.10 is the last node."
+ },
+ {
+  "first": "75.2",
+  "last": "75.3",
+  "line": 121,
+  "phrase": null,
+  "toc": "4.10",
+  "gloss": "གནས་ཡོངས་སུ་གྱུར་པའི་དཔེ་ནི་ནམ་མཁའ",
+  "note": "Explanation runs through line 125. No TOC node of its own (see 74.4-75.1)."
+ }
+]
