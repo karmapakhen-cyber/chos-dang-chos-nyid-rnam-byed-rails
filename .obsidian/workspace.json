@@ -196,7 +196,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -213,6 +214,8 @@
   },
   "active": "bc41e395c918f551",
   "lastOpenFiles": [
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-review-notes.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded-དོན་མཚམས།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/རྩ་བ། འགྲེལ་པའི་དོན་མཚམས་ཞིབ་པ།.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded-ཞིབ་པ།.md",
@@ -222,8 +225,6 @@
     "0-INBOX/temp/TX-dbyig/units2.json",
     "0-INBOX/temp/TX-dbyig/build2.py",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། དོན་མཚམས།-review-notes.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-review-notes.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded-དོན་མཚམས།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/རྩ་བ། འགྲེལ་པའི་དོན་མཚམས།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded.md",
     "0-INBOX/temp/TX-dbyig/patch.py",
