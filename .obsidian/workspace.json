@@ -6,7 +6,6 @@
       {
         "id": "ed8f239f537f5225",
         "type": "tabs",
-        "dimension": 66.79536679536679,
         "children": [
           {
             "id": "bc41e395c918f551",
@@ -14,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། ཞིབ་པ།-review-notes.md",
+                "file": "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/ཡེ་ཤེས་སྣང་བ།-transcluded.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,23 +21,22 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "འགྲེལ་པ། ཞིབ་པ།-review-notes"
+              "title": "ཡེ་ཤེས་སྣང་བ།-transcluded"
             }
           }
         ]
       },
       {
-        "id": "436800470ed6be77",
+        "id": "7f5506a95ddd9c37",
         "type": "tabs",
-        "dimension": 33.204633204633204,
         "children": [
           {
-            "id": "ac139c97dacf114f",
+            "id": "d7da73273aa87a8f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
+                "file": "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/ཡེ་ཤེས་སྣང་བ། TOC Tree.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -46,7 +44,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།"
+              "title": "ཡེ་ཤེས་སྣང་བ། TOC Tree"
             }
           }
         ]
@@ -122,8 +120,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 382.22327041625977,
-    "collapsed": true
+    "width": 382.22327041625977
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -201,13 +198,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/ཡེ་ཤེས་སྣང་བ། TOC Tree.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -219,9 +216,19 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "040d7cd0b12a5a55",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -241,18 +248,20 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "bc41e395c918f551",
+  "active": "d7da73273aa87a8f",
   "lastOpenFiles": [
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/ཡེ་ཤེས་སྣང་བ།-transcluded.md",
+    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ་ཡེ་ཤེས་སྣང་བ་རྣམ་འབྱེད།/ཡེ་ཤེས་སྣང་བ། TOC Tree.md",
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། ཞིབ་པ།-review-notes.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded-དོན་མཚམས།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-transcluded-ཞིབ་པ། Reviesed.md",
-    "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ།-review-notes.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/རྩ་བ། འགྲེལ་པའི་དོན་མཚམས་ཞིབ་པ།.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། TOC Tree.md",
     "1-SOURCES/Commentaries/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། ཞིབ་པ།-review-notes.md",
     "0-INBOX/temp/TX-dbyig/units2.json",
     "0-INBOX/temp/TX-dbyig/build2.py",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། དོན་མཚམས།-review-notes.md",
@@ -276,8 +285,6 @@
     "0-INBOX/temp/TOC-dbyig-vritti/enumerations/chunk_000.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded.md",
     "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན། དོན་མཚམས།-review-notes.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded-དོན་མཚམས།.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྩ་བ། རྣམ་བཤད་རྒྱན་གྱི་དོན་མཚམས།.md",
-    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-review-notes.md"
+    "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་འབྱེད་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན།/རྣམ་བཤད་རྒྱན།-transcluded-དོན་མཚམས།.md"
   ]
 }
