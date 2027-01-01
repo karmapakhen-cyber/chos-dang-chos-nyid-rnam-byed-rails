@@ -16,7 +16,10 @@
               "state": {
                 "file": "0-INBOX/raw-data/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་འགྲེལ་པ།/འགྲེལ་པ། ཞིབ་པ།-review-notes.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "འགྲེལ་པ། ཞིབ་པ།-review-notes"
@@ -37,7 +40,10 @@
               "state": {
                 "file": "1-SOURCES/Text/ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་ཚིག་ལེའུར་བྱས་པ།"
@@ -116,7 +122,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 382.22327041625977
+    "width": 382.22327041625977,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
